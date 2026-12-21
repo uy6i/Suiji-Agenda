@@ -1,0 +1,13 @@
+dist/
+build/
+.k90build/
+*.apk
+*.idsig
+*.p12
+*.jks
+*.keystore
+*sign.txt
+.env*
+local.properties
+.idea/
+*.log
